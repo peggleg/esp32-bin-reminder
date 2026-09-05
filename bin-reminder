@@ -1,5 +1,5 @@
 esphome:
-  name: bin-reminder
+  name: esphome-web-f613a4
   friendly_name: Bin Reminder
   min_version: 2025.9.0
   name_add_mac_suffix: false
@@ -14,14 +14,14 @@ logger:
 
 api:
   encryption:
-    key: "xxx"
+    key: "FeCzQYkAaYFnyU9ZRKoc970tEKVKTZxYDl06z4rqJjA="
   on_client_connected:
     then:
       - component.update: bin_display
 
 ota:
   - platform: esphome
-    password: "xxx"
+    password: "2fde31db2b5206de9172c2b530073a04"
 
 wifi:
   ssid: !secret wifi_ssid
@@ -47,7 +47,7 @@ button:
 text_sensor:
   - platform: homeassistant
     id: next_general_waste_collection
-    entity_id: sensor.corrected_waste_collection
+    entity_id: sensor.home_general_waste
     internal: true
     on_value:
       then:
@@ -55,7 +55,7 @@ text_sensor:
     
   - platform: homeassistant
     id: next_recycling_collection
-    entity_id: sensor.corrected_recycling_collection
+    entity_id: sensor.home_mixed_recycling
     internal: true
     on_value:
       then:
