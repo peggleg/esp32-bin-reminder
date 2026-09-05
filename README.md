@@ -5,7 +5,7 @@ This project displays the next general waste and recycling collection dates on a
 ## Features
 
 *   **Bin Collection Reminders:** Displays upcoming general waste and recycling collection dates.
-*   **Home Assistant Integration:** Retrieves collection data from Home Assistant sensors (`sensor.general_waste` and `sensor.mixed_recycling`).
+*   **Home Assistant Integration:** Retrieves collection data from Home Assistant sensors (`sensor.home_general_waste` and `sensor.home_mixed_recycling`).
 *   **ST7789V Display:** Utilizes an ST7789V TFT display (240x240) to show information.
 *   **Custom Fonts and Images:** Uses a custom font (NotoSans-Regular.ttf) and bin-specific images (general-waste.png, recycling.png).
 *   **WiFi Connectivity:** Connects to your local WiFi network.
